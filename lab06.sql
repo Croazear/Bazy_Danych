@@ -6,7 +6,6 @@
 -- SELECT DEPARTMENT_ID , sum(pensja) from employee group by DEPARTMENT_ID order by DEPARTMENT_ID desc
 -- SELECT JOB_POSITION_ID, AVG(pensja) from employee group by JOB_POSITION_ID having count(*) >= 3 and avg(pensja) > 3000;
 
--- do zmiany
 -- SELECT DISTINCT(pensja) FROM employee where DEPARTMENT_ID IN(SELECT DEPARTMENT_ID FROM employee group by DEPARTMENT_ID having count(*) > 4)order by pensja asc;
 
 -- --------------------------zad 3------------------------------
